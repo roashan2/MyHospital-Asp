@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyHospital/MyHospital.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" Id="a3912643-6f71-4c9f-879c-4c0efb356bb0" />
+</Solution>
